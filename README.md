@@ -1,6 +1,14 @@
-# EchoParrot
+<p align="center">
+  <img src="app.png" alt="EchoParrot Icon" width="150">
+</p>
 
-EchoParrot is a lightweight, floating Text-to-Speech (TTS) utility powered by the Microsoft Edge TTS engine. Designed for users who need to consume text while multitasking, it offers a sophisticated, non-intrusive way to listen to content with high-quality vocal synthesis.
+<h1 align="center">EchoParrot</h1>
+
+<p align="center">
+  A lightweight, floating Text-to-Speech (TTS) utility powered by the Microsoft Edge TTS engine.
+</p>
+
+EchoParrot is designed for users who need to consume text while multitasking. It offers a sophisticated, non-intrusive way to listen to content with high-quality vocal synthesis. Designed for users who need to consume text while multitasking, it offers a sophisticated, non-intrusive way to listen to content with high-quality vocal synthesis.
 
 ## Key Features
 
@@ -35,7 +43,7 @@ EchoParrot is a lightweight, floating Text-to-Speech (TTS) utility powered by th
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/你的用戶名/EchoParrot.git
+git clone https://github.com/hanabi3558/EchoParrot.git
 cd EchoParrot
 ```
 
